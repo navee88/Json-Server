@@ -1,0 +1,21 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Alice Johnson",
+      "email": "alice@example.com"
+    },
+    {
+      "id": "3aab",
+      "name": "sdf2",
+      "email": "sdf@gmail.com"
+    }
+  ],
+  "students": [
+    {
+      "id": "7281",
+      "name": "as",
+      "email": "asd@gmail.com"
+    }
+  ]
+}
